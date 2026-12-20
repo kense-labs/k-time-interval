@@ -1,6 +1,6 @@
 package {
     name = "time_interval"
-    version = "0.2.0"
+    version = "0.2.1"
     license = "MIT"
     edition = "2026"
     description = "K0048 K 时间区间 (基础库 / 时间与日历)"
